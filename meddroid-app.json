@@ -1,0 +1,13 @@
+{
+  "id": "cage-evidence-checker",
+  "name": "CAGE Evidence Checker",
+  "tagline": "Research-only structural integrity checks on synthetic AI evidence bundles.",
+  "about": "An offline developer test utility for checking JSON evidence references, duplicates and malformed fields. Uses synthetic examples only; it does not verify clinical facts, diagnose, or change patient records.",
+  "forWho": "MedDroid developers and researchers; not for patient care",
+  "version": "1.0.0",
+  "author": "CAGE / Innovative Creative Solutions",
+  "email": "257646882+brickbruce1975-ship-it@users.noreply.github.com",
+  "offlineAi": true,
+  "permissions": ["offline-ai"],
+  "entry": "App.tsx"
+}
